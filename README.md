@@ -1,4 +1,8 @@
-<h1 align="center">Simple Calculator</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+  <source type="image/avif" srcset=".github/images/cover.avif">
+  <img src=".github/images/cover.webp" width="100%" alt="Simple Calculator: a small desktop calculator in Python and Tkinter">
+</picture>
 
 <p align="center">A small desktop calculator in Python and Tkinter.</p>
 
